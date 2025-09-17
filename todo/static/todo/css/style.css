@@ -1,0 +1,4 @@
+body { background: #f8f9fa; font-family: Arial, sans-serif; }
+.container { max-width: 900px; }
+.card { border-radius: 6px; }
+.form-control { margin-bottom: 10px; }
